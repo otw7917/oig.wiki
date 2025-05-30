@@ -58,7 +58,8 @@ const headerStyles = cva(
 
 ### Day3
 
-> [!TIP] 카카오톡 OG 초기화 팁
+> [!TIP] 
+> 카카오톡 OG 초기화 팁
 > **SEO 를 위한 메타데이터**
 >
 > 카카오톡의 경우 자체적으로 캐시처리를 하는데 이걸 확인해보고 싶으면
@@ -67,7 +68,8 @@ const headerStyles = cva(
 
 ### Day4
 
-> [!important] 디자인 토큰을 잘 활용해보자
+> [!important] 
+> 디자인 토큰을 잘 활용해보자
 
 - **oklch**
 
