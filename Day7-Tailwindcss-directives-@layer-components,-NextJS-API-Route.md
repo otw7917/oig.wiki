@@ -94,3 +94,16 @@
 * **API Route**는 **빠른 프로토타이핑**과 **MVP**에 이상적입니다.
 * 실제 서비스로 확장할 때는 **콜드 스타트**와 **런타임 제약**을 고려해 **전용 서버** 또는 **Managed Backend**를 병행 구축하는 것이 좋습니다.
 
+## npm run build 실패로 인한 Vercel 배포 중단 사례
+### 개요
+- Vercel에서 자동 배포 중 npm run build 실패 발생
+- 원인: TypeScript strict 모드 + ESLint 에러
+- 그 결과, Preview 배포가 중단됨
+
+참고: GitHub remote 브랜치에 push하면 해당 브랜치를 기준으로 preview URL이 자동 배포됨
+
+### 주요 문제
+- catch (err)에서 암묵적 any 발생 → 빌드 실패
+- ESLint 설정 상 any 허용 불가
+- 해결 방법으로 unknown 타입 + instanceof Error 활용:
+<img width="1141" alt="image" src="https://github.com/user-attachments/assets/12ef0ba3-c157-48c7-ae47-d0aa1635b322" />
